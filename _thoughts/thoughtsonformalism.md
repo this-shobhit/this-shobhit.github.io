@@ -1,5 +1,5 @@
 ---
-title: Book review – placeholder
+title: Thoughts on formalism 
 date: 2025-02-22
 ---
 
