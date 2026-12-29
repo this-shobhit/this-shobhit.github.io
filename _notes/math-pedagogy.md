@@ -1,6 +1,6 @@
 ---
 title: Foundations of mathematical pedagogy
-date: 2026-12-29
+date: 2026-07-01
 show_in_thoughts: true
 show_title: true
 ---
