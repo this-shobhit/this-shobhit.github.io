@@ -79,7 +79,17 @@ p, blockquote {
   font-size: 30px;
 }
 
+.photo-location {
+    position: absolute;
+    bottom: 12px;
+    right: 16px;
+    font: 11px/1.4 "Merriweather Sans", sans-serif;
+    color: rgba(255, 255, 255, .72);
+    text-shadow: 0 1px 3px #222;
+}
+
 #cover {
+    position: relative;
     background: url('../images/landing.jpg') no-repeat center;
     background-size: cover;
     width: 100%;

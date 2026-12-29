@@ -12,7 +12,9 @@ nav_order: 3
         <h2>Thoughts and Reviews</h2>
       </header>
       <ul class="post-list">
-      {% for thought in site.thoughts reversed %}
+      {% assign shared_notes = site.notes | where: "show_in_thoughts", true %}
+      {% assign entries = site.thoughts | concat: shared_notes | sort: "date" %}
+      {% for thought in entries reversed %}
         <li class="post">
           <h2><a href="{{ site.baseurl }}{{ thought.url }}">{{ thought.title }}</a></h2>
           {% if thought.date %}

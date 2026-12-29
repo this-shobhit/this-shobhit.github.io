@@ -1,3 +1,9 @@
+- file: "Reachability_Strategies_SBMF_2026.pdf"
+  title: "Preservation and Repair of Reachability Strategies in a Changing Game Arena"
+  date: "December 2026"
+  note: "SBMF 2026, Rio de Janeiro"
+  sort: 2026-12
+
 - file: "DataMods_Slides.pdf"
   title: "From Transformers to Weighted Automata: Towards the Verification of Large Language Models"
   date: "November 2025"

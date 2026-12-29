@@ -1,10 +1,10 @@
 ---
-title: Logic and computation
-date: 2025-02-15
+title: My unfinished notes on logic and computation
+date: 2026-12-29
 ---
 
-The connection between logic and computation runs deep, from the Curry-Howard correspondence to automated theorem proving.
+I've put together some [notes on basic logic and computation]({{ '/pdfs/Logic_and_Computation_Notes.pdf' | relative_url }}) (PDF). They're still unfinished.
 
 <!-- more -->
 
-Understanding how proofs correspond to programs, and vice versa, sheds light on both fields. This note is a stub—expand with your own observations and links.
+I start with a little history, then get into syntax, semantics and propositional logic.
