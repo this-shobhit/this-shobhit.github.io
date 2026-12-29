@@ -6,6 +6,7 @@ layout: default
   <div class="writing">
     <!-- {% include header.html %} -->
     <div class="content">
+      {% if page.show_title %}<h2>{{ page.title }}</h2>{% endif %}
       {{ content }}
     </div>
     {% include footer.html %}
